@@ -1,19 +1,19 @@
 class CreateCdkApp < Formula
   desc "Create a new CDK project scaffold"
   homepage "https://github.com/dreamorosi/create-cdk-app-cli"
-  version "0.7.1"
+  version "0.7.2"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/dreamorosi/create-cdk-app-cli/releases/download/v0.7.1/create-cdk-app-aarch64-apple-darwin.tar.xz"
-    sha256 "761b07439e7a9d276c18612fbfdc1aa52033d69e214469bb046877f7957c897d"
+    url "https://github.com/dreamorosi/create-cdk-app-cli/releases/download/v0.7.2/create-cdk-app-aarch64-apple-darwin.tar.xz"
+    sha256 "87f738395af00b94a61faf979d7627fac2646d0cec6f1023ab86e9376a4c2c52"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/dreamorosi/create-cdk-app-cli/releases/download/v0.7.1/create-cdk-app-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "f5c3d553dd594e5e0a0f36399165997cf20fcb77feb6d0dd5f8c9376c66ffdc3"
+      url "https://github.com/dreamorosi/create-cdk-app-cli/releases/download/v0.7.2/create-cdk-app-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d5daa08ecc95d6b509f1d695782521c99d2a199e1d94344d47ef42290d26065b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dreamorosi/create-cdk-app-cli/releases/download/v0.7.1/create-cdk-app-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a9942106b56ba630c4deb3fdb642e4b17dca40bb3ecdeb55d17bdd9697bdf49f"
+      url "https://github.com/dreamorosi/create-cdk-app-cli/releases/download/v0.7.2/create-cdk-app-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "559b5e11a77266d4f5f799adcec8ce722a741427db8a5f44c96eb3d586fb6bef"
     end
   end
   license "MIT"
@@ -40,9 +40,15 @@ class CreateCdkApp < Formula
   end
 
   def install
-    bin.install "create-cdk-app" if OS.mac? && Hardware::CPU.arm?
-    bin.install "create-cdk-app" if OS.linux? && Hardware::CPU.arm?
-    bin.install "create-cdk-app" if OS.linux? && Hardware::CPU.intel?
+    if OS.mac? && Hardware::CPU.arm?
+      bin.install "create-cdk-app"
+    end
+    if OS.linux? && Hardware::CPU.arm?
+      bin.install "create-cdk-app"
+    end
+    if OS.linux? && Hardware::CPU.intel?
+      bin.install "create-cdk-app"
+    end
 
     install_binary_aliases!
 
