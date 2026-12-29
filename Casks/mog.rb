@@ -6,15 +6,15 @@ cask "mog" do
     end
   end
 
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     on_arm do
-      sha256 "7b2719b174009619796c3b60216699fd5044d97ca467487ecf7a19e0092d4c68"
+      sha256 "cf14939ef8f71710f9dc22b7ea83b1628e82667e01855f691bc3f05320f3250a"
       url "https://github.com/dreamorosi/mog/releases/download/v#{version}/mog_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "da483c0641b22d3c66b0351fc0d5ffe0a5c5d16c33e2c27f25019dda641cadde"
+      sha256 "203201f77e626b3ecce28757c9baa48ae0a1cdc3b74206d9a21ca80bbd042f71"
       url "https://github.com/dreamorosi/mog/releases/download/v#{version}/mog_#{version}_darwin_amd64.tar.gz"
     end
   end
