@@ -1,10 +1,10 @@
 class Litra < Formula
   desc "A small CLI for the Logitech Litra Glow"
   homepage "https://github.com/dreamorosi/litra-cli"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/dreamorosi/litra-cli/releases/download/v0.1.0/litra-aarch64-apple-darwin.tar.xz"
-    sha256 "5ef480936d3c010404b352865cf44d4c49db6d2532550650cb4a5297af7bd796"
+    url "https://github.com/dreamorosi/litra-cli/releases/download/v0.1.1/litra-aarch64-apple-darwin.tar.xz"
+    sha256 "7362b19b7e60222b31f4bf5203da756173900686227cab026294a5e59d2f373e"
   end
   license "MIT"
 
